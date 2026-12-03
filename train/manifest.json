@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "project": "Fursa",
+  "target_hardware": "NVIDIA RTX PRO 5000 Blackwell (72GB)",
+  "runs": []
+}

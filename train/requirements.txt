@@ -1,0 +1,9 @@
+# Data prep & evaluation (lightweight — install anywhere)
+openai>=1.50.0
+pyyaml>=6.0.1
+python-dotenv>=1.0.1
+pypdf>=5.0.0
+tqdm>=4.66.0
+
+# Training VM only (install on Linux GPU VM with CUDA 12.4+/12.8+):
+# pip install unsloth datasets trl transformers accelerate peft bitsandbytes
